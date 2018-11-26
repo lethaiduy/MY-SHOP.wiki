@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/10066349/spring-display-image-on-jsp-file
